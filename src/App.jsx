@@ -1,23 +1,22 @@
 import React from 'react'
-
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import HomeCards from './components/HomeCards'
+import JobListings from './components/JobListings'
+import ViewAllJobs from './components/ViewAllJobs'
+ 
 const App = () => {
-
-  const name = 'John';
-  const names = ['Brad', 'Mary', 'Joe', 'Sara'];
-  const loggedIn = true;
-
-
   return (
     <>
-    <div style={{ color: 'red' }} className='text-5xl'>Hello {name} </div>
-    <ul>
-      {names.map((name, index) => (
-        <li key={index}>{name}</li>
-      ))}
-    </ul>
-    {loggedIn && <h1>Hello Member!</h1>}
-  
-  </>
+
+      <Navbar />
+      <Hero />
+      <HomeCards />
+      <JobListings />
+      <ViewAllJobs />
+
+
+    </>
   )
 }
 
